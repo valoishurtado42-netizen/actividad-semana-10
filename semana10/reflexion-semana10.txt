@@ -1,0 +1,3 @@
+REFLEXIÓN SEMANA 10
+
+Las metodologías ágiles permiten organizar mejor el trabajo porque ayudan a establecer prioridades y avanzar por etapas. El uso de un backlog facilita identificar las tareas más importantes y distribuirlas entre los integrantes del equipo. Las iteraciones permiten revisar los avances y realizar mejoras continuamente. La automatización reduce el tiempo dedicado a actividades repetitivas y disminuye la posibilidad de errores. Además, herramientas como Telegram permiten enviar notificaciones rápidas y mejorar la comunicación. Sin embargo, estas herramientas deben utilizarse de manera responsable y sin compartir información sensible. De esta forma, se fortalece la organización, la transparencia y la participación dentro de una comunidad.
